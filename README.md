@@ -1,26 +1,32 @@
-# E_Commerce_Churn_Analysis
+# E-Commerce Customer Churn Analysis
 
-פרויקט זה מנתח נטישת לקוחות (Churn) בפלטפורמת E-commerce במטרה להבין את הגורמים לנטישה ולגבש אסטרטגיית שימור כלכלית מבוססת נתונים (ROI).
+This project analyzes customer churn on an e-commerce platform to understand the drivers of churn and build a data-driven, economically sound retention strategy (ROI).
 
-## מטרות הפרויקט
-* **ניתוח התנהגותי:** זיהוי משתנים המשפיעים על הסתברות הנטישה (כגון ותק, שביעות רצון ותלונות).
-* **ניתוח כלכלי:** חישוב נקודת האיזון להשקעה בשימור לקוחות (קופונים/הטבות) ומקסום החזר ההשקעה (ROI).
-* **מודלים:** שימוש בלמידת מכונה לחיזוי לקוחות בסיכון ופילוח לקוחות.
+## Project Goals
 
-## מבנה הפרויקט
-* `code_models_2.ipynb`: ה-Notebook המכיל את כל תהליך העבודה - מניקוי נתונים ו-ETL ועד להרצת מודלי החיזוי והניתוח הכלכלי.
-* `erd.png`: דיאגרמת הקשרים בין הישויות במאגר הנתונים.
+- **Behavioral analysis:** Identify the variables that affect churn probability (such as tenure, satisfaction, and complaints).
+- **Economic analysis:** Calculate the break-even point for investing in customer retention (coupons/benefits) and maximize return on investment (ROI).
+- **Models:** Use machine learning to predict at-risk customers and segment the customer base.
 
-## ממצאים עיקריים
-* המודלים הצליחו לזהות כ-87% מהלקוחות הנוטשים.
-* הגורמים המשפיעים ביותר: ותק נמוך, מיעוט החזרים כספיים (Cashback), תלונות, ומרחק גיאוגרפי מהמחסן.
-* **אסטרטגיית שימור:** הטמעת קמפיין "Welcome Safeguard" ללקוחות חדשים נמצאה ככלכלית ביותר, עם היתכנות לרווח נטו חיובי גם בשיעורי הצלחה צנועים (מעל 8.5% הצלת לקוחות)
-.
-## כלים וטכנולוגיות
-* **שפת תכנות:** Python
-* **ניתוח ועיבוד נתונים:** Pandas, NumPy
-* **למידת מכונה:** Scikit-learn (מודל Perceptron)
-* **ויזואליזציה:** Matplotlib, Seaborn, Tableau
-* **סביבת עבודה:** Jupyter Notebook
+## Project Structure
+
+- `code_models_2.ipynb`: The notebook containing the full workflow — from data cleaning and ETL to predictive modeling and economic analysis.
+- `erd.png`: Entity-relationship diagram of the data warehouse.
+
+## Key Findings
+
+- The models identified approximately 87% of churning customers.
+- The strongest churn drivers: low tenure, low cashback, complaints, and geographic distance from the warehouse.
+- **Retention strategy:** A "Welcome Safeguard" campaign for new customers was found to be the most economical option, with positive net profit feasible even at modest success rates (above 8.5% of customers saved).
+
+## Tools & Technologies
+
+- **Programming language:** Python
+- **Data analysis and processing:** Pandas, NumPy
+- **Machine learning:** Scikit-learn (Perceptron model)
+- **Visualization:** Matplotlib, Seaborn, Tableau
+- **Environment:** Jupyter Notebook
+
 ![ERD Diagram](erd.png)
-*הפרויקט בוצע כחלק מהלימודים בתואר B.Sc במדעי הנתונים.*
+
+*This project was completed as part of the B.Sc. in Data Science degree.*
